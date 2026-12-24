@@ -10,7 +10,7 @@ My approach integrates high-throughput phenotyping, genomics, transcriptomics an
 - **Drought tolerance:** using genome sequencing and variant discovery to study drought-contrasting genotypes
 - **High-throughput phenotyping:** measuring root traits from images with computer vision and deep learning
 - **Transcriptomics:** finding genes that respond to salt stress using RNA-seq
-- - **Genomic selection and machine learning:** developing prediction models that integrate genomic and phenotypic data to identify superior alfalfa germplasm earlier in the breeding cycle
+- **Genomic selection and machine learning:** developing prediction models that integrate genomic and phenotypic data to identify superior alfalfa germplasm earlier in the breeding cycle
 
 ## Current projects
 - **Seedling root phenotyping:** developing an image-based pipeline that uses classical image analysis and deep learning segmentation to measure root traits in alfalfa seedlings
