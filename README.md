@@ -16,7 +16,7 @@ My approach integrates high-throughput phenotyping, genomics, transcriptomics an
 - **Seedling root phenotyping:** developing an image-based pipeline that uses classical image analysis and deep learning segmentation to measure root traits in alfalfa seedlings
 - **Drought genomics:** SNP and variant calling in alfalfa genotypes that differ in drought response
 - **Salt-stress RNA-seq:** a cross-study analysis of the alfalfa salt response using public data
-- **Alfalfa variety trial:** summarizing yield data from Las Cruces, New Mexico
+
 
 ## Tools
 Python | PyTorch | OpenCV | Jupyter | Linux command line | Git
